@@ -50,8 +50,8 @@ Enemies start simple and gain a side with each tier, up to ten.
 | 6 | Hexagon | ⬢ |
 | 7 | Heptagon | ⬣ |
 | 8 | Octagon | ⯄ |
-| 9 | Nonagon | ◉ |
-| 10 | Decagon | ● |
+| 9 | Nonagon | ? |
+| 10 | Decagon | ? |
 
 A **right triangle** (◣) also appears every 90 seconds.
 
