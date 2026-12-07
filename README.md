@@ -59,7 +59,3 @@ A **right triangle** (◣) also appears every 90 seconds.
 
 - [Python](https://www.python.org)
 - [Pygame](https://www.pygame.org)
-
-## License
-
-No license has been added yet.
